@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kit de implantação · modelos para implantar software do kickoff ao pós-virada</title>
+  <meta name="description" content="Modelos abertos para implantação de software: plano de implantação com RACI e riscos, checklist de kickoff, roteiro de treinamento, playbook pós-virada e e-mails prontos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="tema.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <div class="pagina">
+    <aside class="lateral" aria-label="Sumário">
+      <p class="marca"><span class="marca__logo" aria-hidden="true">KI</span>Kit de implantação</p>
+      <nav>
+        <ol class="sumario" id="sumario"></ol>
+      </nav>
+      <div class="lateral__acoes">
+        <button type="button" class="botao" id="imprimir">Imprimir ou salvar em PDF</button>
+        <button type="button" class="botao botao--texto" id="limpar">Desmarcar todas as listas</button>
+      </div>
+    </aside>
+
+    <main id="conteudo">
+      <header class="capa">
+        <h1>Kit de implantação de software</h1>
+        <p class="capa__lead">Do kickoff à passagem para o suporte: os documentos, listas e mensagens que eu uso para levar um cliente do contrato assinado ao sistema em uso de verdade.</p>
+        <p class="capa__licenca">Modelos abertos, com licença MIT. Use, adapte e compartilhe.</p>
+        <nav aria-label="Etapas da implantação">
+          <ol class="fases">
+            <li><a href="#plano-de-implantacao"><b>Planejar</b><span>Plano de implantação</span></a></li>
+            <li><a href="#checklist-de-kickoff"><b>Começar</b><span>Checklist de kickoff</span></a></li>
+            <li><a href="#roteiro-de-treinamento"><b>Treinar</b><span>Roteiro de treinamento</span></a></li>
+            <li><a href="#playbook-pos-virada"><b>Acompanhar</b><span>Playbook pós-virada</span></a></li>
+            <li><a href="#modelos-de-comunicacao"><b>Comunicar</b><span>E-mails prontos</span></a></li>
+          </ol>
+        </nav>
+        <div class="capa__uso">
+          <h2>Como usar</h2>
+          <p>Leia na ordem na primeira vez. Depois, cada modelo funciona sozinho: copie o arquivo em Markdown para o seu projeto, ou marque as listas aqui mesmo. As marcações ficam salvas no seu navegador.</p>
+          <p>Os trechos entre colchetes, como <span class="campo">[nome do cliente]</span>, são para trocar pelo dado do seu projeto.</p>
+        </div>
+      </header>
+
+      <div id="modelos"></div>
+    </main>
+  </div>
+
+  <footer class="rodape">
+    <p>Feito por <a href="https://github.com/codifica-solucoes">Stephanny</a>, a partir da prática em implantações de sistema no Brasil e na América Latina. Use, adapte e compartilhe.</p>
+  </footer>
+
+  <script src="markdown.js"></script>
+  <script src="conteudo.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
